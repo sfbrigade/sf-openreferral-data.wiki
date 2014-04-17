@@ -1,4 +1,7 @@
 ## Need to be worked on:
+Source Google Doc can be found here: https://docs.google.com/a/change.org/spreadsheet/ccc?key=0ArHmv-6U1drqdGxmNTFwdjl5ckZUZmhGNFNzVWp4c3c&usp=sharing#gid=14
+
+Many of the sources need to be evaluated, and the data source found on the page. If you'd like to help but have little/no programming experience, it would be super helpful to go to each data source, find where the data lives, and update the Google doc (and maybe add the url link here).
 
 ## Working on:
 Adam & Ben:
