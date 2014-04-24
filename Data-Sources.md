@@ -10,4 +10,5 @@ Adam & Ben:
 Scott:
  * Asian womens shelter http://www.sfaws.org/ (pull request: https://github.com/sfbrigade/sf-openreferral-transform-scripts/pull/5)
  * San Francisco Domestic Violence consortium http://www.dvcpartners.org/index.php?option=com_content&view=article&id=46&Itemid=74 (commited: https://github.com/sfbrigade/sf-openreferral-transform-scripts/commit/61bdde0c14abf0b264b9ff5bbe364746edd95381)
- * Mental health association of san francisco http://www.mentalhealthsf.org/help-now/hotline-crisis-supports/
+ * Mental health association of san francisco http://www.mentalhealthsf.org/help-now/hotline-crisis-supports/ doesn't seem like enough data to include in the locations object
+ * SF Free Mental Health Chart http://www.freeprintshop.org/download/mental_english.pdf
