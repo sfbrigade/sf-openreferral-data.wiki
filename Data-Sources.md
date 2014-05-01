@@ -15,3 +15,6 @@ Scott:
 
 Jesse:
 * Glide Church http://www.glide.org/
+
+Yuri:
+* List of Tenant Resources http://hrcsf.org/links.html
