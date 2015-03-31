@@ -1,6 +1,8 @@
 ##About the Project
 
 ##A User-Centered Approach  
+
+##Why Open Source?
  
 ##The Problem  
 Agencies and organizations create and maintain many different community resource directories. Each organization applies similar resources and effort against a shared issue, but there is no shared knowledge. Although they share similar goals and challenges, these efforts work in isolation of each other.
