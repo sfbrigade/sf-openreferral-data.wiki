@@ -6,6 +6,6 @@ We also expect our contributors to be **communicative.** If you cannot make hack
 
 Likewise, if you see that something needs to be done that is not being addressed, **take initiative** and do it. Your team members will be grateful. 
 
-Lastly, we also expect that our contributors have a current set of skills that match our needs (see Getting Started.) Unfortunately, at this time we are unable to accommodate hackers who are simply “interested” in our project. However, our needs do change depending on where we are at in development, so if you want to contribute but the time is not right, please don’t hesitate to reach out to project management. 
+Lastly, we also expect that our contributors have a current set of skills that match our needs (see [Getting Started](https://github.com/sfbrigade/sf-openreferral/wiki/Getting-Started).) Unfortunately, at this time we are unable to accommodate hackers who are simply “interested” in our project. However, our needs do change depending on where we are at in development, so if you want to contribute but the time is not right, please don’t hesitate to reach out to project management. 
 
 We greatly value our contributors, without them this project would not exist. We hope you will join us! 
