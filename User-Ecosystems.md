@@ -1,0 +1,12 @@
+##Roles  
+<u>**Help Seeker**</u>  
+Individual or group from the community at large in need of services
+
+<u>**Service Provider**</u>  
+Individual who consults data and makes analog notes
+
+<u>**Database/Systems Administrator**</u>  
+Maintains database and/or contract managements systemsGrants Manager with reporting requirements as part of their grantPeople who produce guides books, web, etc  of services (city and non-profit)People with pre-existing database systemsCivic hack devs (proto-power users)
+
+<u>**Researcher**</u>  
+People who collect and analyze data on social services to understand the health of a communityAnyone who wants to use aggregated service directory data, in synthesis with other kinds of data, for the purpose of understanding community health and other trends (funders, policymakers, planners, community leaders, etc)
