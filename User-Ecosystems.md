@@ -1,5 +1,7 @@
 ![](https://cloud.githubusercontent.com/assets/10539766/7011016/7c4798f4-dc5a-11e4-826a-5a22ab87bdc1.png)  
 
+![](https://cloud.githubusercontent.com/assets/10539766/7011020/805969e0-dc5a-11e4-9bb1-e1e8883884f4.png)  
+
 ##Roles  
 <u>**Help Seeker**</u>  
 Individual or group from the community at large in need of services
