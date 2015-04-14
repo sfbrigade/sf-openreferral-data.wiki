@@ -24,8 +24,8 @@ Civic hack devs (proto-power users)
 People who collect and analyze data on social services to understand the health of a community  
 Anyone who wants to use aggregated service directory data, in synthesis with other kinds of data, for the purpose of understanding community health and other trends (funders, policymakers, planners, community leaders, etc.)  
 
-##Broad-Level Target Relationships  
-This chart illustrates the relationships 
+##Broad Level Target Relationships  
+This chart illustrates the relationships between key groups and where we as civic hackers fit into the picture. The main goal of civic hacking is to make government more efficient so that it serves the people better. The secondary effect of this encouraging the public to take a more active role in dialoguing with and participating in their governments, further improving it's effectiveness. However, we hope that our efforts will
 
 ![Larger Service Ecosystem](https://cloud.githubusercontent.com/assets/10539766/7129865/fda3a6f2-e21a-11e4-85ae-fc4570be0832.png)  
 
