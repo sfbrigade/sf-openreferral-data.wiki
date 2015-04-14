@@ -25,7 +25,9 @@ People who collect and analyze data on social services to understand the health 
 Anyone who wants to use aggregated service directory data, in synthesis with other kinds of data, for the purpose of understanding community health and other trends (funders, policymakers, planners, community leaders, etc.)  
 
 ##Broad Level Target Relationships  
-This chart illustrates the relationships between key groups and where we as civic hackers fit into the picture. The main goal of civic hacking is to make government more efficient so that it serves the people better. The secondary effect of this encouraging the public to take a more active role in dialoguing with and participating in their governments, further improving it's effectiveness. However, we hope that our efforts will
+This chart illustrates the relationships between key groups and where we as civic hackers fit into the picture. **The primary goal of civic hacking is to make government more efficient so that it serves the people better.** By setting an example for the public, civic hackers encourage citizens to take a more active role in participating in their governments. A high level of citizen engagement improves government effectiveness, thus improving quality of life for everyone.  
+
+In addition, civic hackers see an opportunity to set an example for the larger open source community on how to engage with others outside of their circles. There is tremendous potential for revolutionary innovation to be developed with and driven by the open source ethos. However, until the broader open source community begins to engage others in a positive way, this potential at best will go unrealized. 
 
 ![Larger Service Ecosystem](https://cloud.githubusercontent.com/assets/10539766/7129865/fda3a6f2-e21a-11e4-85ae-fc4570be0832.png)  
 
