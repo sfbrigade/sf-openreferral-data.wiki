@@ -24,6 +24,9 @@ Civic hack devs (proto-power users)
 People who collect and analyze data on social services to understand the health of a community  
 Anyone who wants to use aggregated service directory data, in synthesis with other kinds of data, for the purpose of understanding community health and other trends (funders, policymakers, planners, community leaders, etc.)  
 
+##Broad-Level Target Relationships  
+This chart illustrates the relationships 
 
-![Larger Service Ecosystem](https://cloud.githubusercontent.com/assets/10539766/7128454/23aee7d0-e207-11e4-8d31-8b81f854a171.png)
+![Larger Service Ecosystem](https://cloud.githubusercontent.com/assets/10539766/7129865/fda3a6f2-e21a-11e4-85ae-fc4570be0832.png)  
+
 
