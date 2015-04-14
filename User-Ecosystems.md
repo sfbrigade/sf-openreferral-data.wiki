@@ -2,7 +2,7 @@ This page explains what the current service ecosystems are and where our efforts
 
 ##Local Target Relationships  
 The graphic below illustrates the main user groups who will come into contact with Open Referral, and their primary relationships to one another. For now, we are targeting the relationship between service providers and systems administrators, putting our product in the center of this ecosystem. **Service Providers and Systems Administrators are our primary users.** Each group's role is detailed below.  
-![Local Target Relationships](https://cloud.githubusercontent.com/assets/10539766/7128455/23c74d84-e207-11e4-9c0b-bc5b1adf629f.png)
+![Local User Ecosystem](https://cloud.githubusercontent.com/assets/10539766/7129993/c5a0ad4c-e21d-11e4-99c6-eba39cb0645e.png)
 
 <u>**Help Seeker**</u>  
 Individual/group from the community at large in need of services  
