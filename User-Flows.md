@@ -1,1 +1,1 @@
-x
+![Current and Proposed SA FTUE Upload Flow](https://cloud.githubusercontent.com/assets/10539766/7189414/b51cda96-e433-11e4-9dff-72edc4807d9d.png)
