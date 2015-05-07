@@ -1,4 +1,4 @@
-This page explains what the current service ecosystems are and where our efforts focused within them.
+This page explains what the current service ecosystems are and where our efforts are focused within them.
 
 ##Local Target Relationships  
 ![Local User Ecosystem](https://cloud.githubusercontent.com/assets/10539766/7129993/c5a0ad4c-e21d-11e4-99c6-eba39cb0645e.png)  
