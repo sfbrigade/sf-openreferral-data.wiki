@@ -1,10 +1,11 @@
-On-boarding + Public Website + Trello + Slack + Git + Google Group + Google Drive
+This is a filled out version of the Code for America product framework template for sponsorship document.
 
-Product Framework This is a branded version of the Code for America product framework template for sponsorship document.
+Jean, please edit this. I saw your product framework was empty and I thought I would add ours as a starter template.  Feel free to undo this (I don't know how to undo and was accidently working in your document instead of mind. I need to learn to use Github wiki's better)
 
 Introduction. . .
 
-What’s the problem you’re solving? There is an unmet demand for maps that promote housing construction advocacy well. Production of maps used for advocating housing construction is currently done infrequently, inefficiently and with limited functionality because different organizations producing and using maps have to make them at great time and expense as an original map project. 
+**What’s the problem you’re solving?** 
+There is an unmet demand for maps that promote housing construction advocacy well. Production of maps used for advocating housing construction is currently done infrequently, inefficiently and with limited functionality because different organizations producing and using maps have to make them at great time and expense as an original map project. 
 See our problem definition document for more info.
 
 Who's your main use case/user? San Francisco Housing Advocacy Coalition (SFHAC) is our primary organization-user who will be a first adopter to modify the map to suit their needs of the moment. SFHAC users are our primary first adopter end-users. 
