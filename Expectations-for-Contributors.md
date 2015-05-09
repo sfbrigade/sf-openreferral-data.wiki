@@ -1,5 +1,3 @@
-**This is a starter page from Jean that I we can customize for SF-in-progress use.  See Jeans original at https://github.com/sfbrigade/sf-openreferral/wiki/About-the-Project/_edit**  
-
 As we are working directly with a government entity we require a certain level of commitment from our contributors to keep the project on track. 
 
 **Regular attendance** is key to the success of our project. We expect our contributors to be able to attend hack night on a weekly, or at least a regular basis, depending on the nature of the work they are doing. 
