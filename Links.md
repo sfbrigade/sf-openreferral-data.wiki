@@ -5,7 +5,13 @@ Everything you wanted to know about the larger project/movement. Here you can fi
 Our info page on the San Francisco Code for America website. 
 
 [SMC-Connect](http://www.smc-connect.org/)  
-An earlier Code for America project implemented in San Mateo County, CA. A precursor to our project.
+An earlier Code for America project using Ohana that was implemented in San Mateo County, CA. A precursor to our project.
+
+[openeligibility.org](http://openeligibility.org/)  
+A distributed, collaborative effort to create an open source, universal human services taxonomy. Our project is using this taxonomy as a starting point to create schemas for our developing platform.
+
+[schema.org](http://schema.org/) 
+A corporate-sponsored collaborative effort to create, maintain, and promote standardized data schemas for use on the internet and electronic communications. Some of our designs are based on this work.
 
 #Related Projects
 
@@ -19,7 +25,10 @@ San Francisco’s first mobile-optimized website that connects homeless and low-
 San Francisco's efforts to modernize city government processes, embrace emerging technology, and engage the public through better technology practices. 
 
 [auntbertha.com](http://auntbertha.com/)  
-A for-profit company based in Austin, TX. In addition to building a nationwide database, they sell other services, such as analytics, to organizations who provide social services. 
+A for-profit company based in Austin, TX. In addition to building a nationwide database, they sell other services, such as analytics, to organizations who provide social services.  
+
+[Purple Binder](http://purplebinder.com/)  
+A social services startup based in Chicago, IL. Purple Binder allows governments and health systems to leverage existing networks of community services — everything from subsidized housing, to access to food, to low-cost behavioral health services. 
 
 
 
