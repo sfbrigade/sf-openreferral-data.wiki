@@ -1,3 +1,1 @@
-Welcome to the SF OpenReferral wiki!
-
-Here you will find information about the project, our goals, approach, and our non-code resources.
+![Welcome to the SF OpenReferral wiki! Here you will find information about the project, our goals, approach, and our non-code resources.](https://cloud.githubusercontent.com/assets/10539766/7644550/388f0a60-fa5b-11e4-9cc1-240497187211.png)
