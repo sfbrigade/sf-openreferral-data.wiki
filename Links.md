@@ -10,7 +10,7 @@ An earlier Code for America project using Ohana that was implemented in San Mate
 [openeligibility.org](http://openeligibility.org/)  
 A distributed, collaborative effort to create an open source, universal human services taxonomy. Our project is using this taxonomy as a starting point to create schemas for our developing platform.
 
-[schema.org](http://schema.org/) 
+[schema.org](http://schema.org/)  
 A corporate-sponsored collaborative effort to create, maintain, and promote standardized data schemas for use on the internet and electronic communications. Some of our designs are based on this work.
 
 #Related Projects
